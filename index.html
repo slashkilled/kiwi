@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Птица Киви</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  background:#0a0a0a;
+  color:#eaeaea;
+  font-family:'Roboto Mono', monospace;
+  scroll-behavior:smooth;
+}
+
+.container{
+  max-width:900px;
+  margin:0 auto;
+  padding:40px 20px;
+  text-align:center;
+}
+
+h1{
+  font-size:60px;
+  margin-bottom:20px;
+}
+
+p{
+  color:#ccc;
+  font-size:18px;
+  line-height:1.7;
+  margin-bottom:18px;
+  font-weight:600;
+}
+
+.start{
+  display:inline-block;
+  margin-top:25px;
+  padding:22px 60px;
+  font-size:26px;
+  text-decoration:none;
+  color:#eaeaea;
+  background:#111;
+  border:2px solid #888;
+  border-radius:60% 40% 60% 40% / 40% 60% 40% 60%;
+}
+
+section{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+  border-top:1px solid #222;
+  position:relative;
+}
+
+.slide{
+  display:flex;
+  max-width:1100px;
+  gap:40px;
+  align-items:center;
+}
+
+.text{
+  flex:1;
+}
+
+.text h2{
+  font-size:32px;
+  margin-bottom:18px;
+}
+
+.text p{
+  font-size:17px;
+}
+
+.image{
+  flex:1;
+}
+
+.image img{
+  width:100%;
+  border-radius:6px;
+}
+
+.arrow{
+  position:absolute;
+  bottom:15px;
+  font-size:38px;
+  font-weight:900;
+  color:#fff;
+  text-decoration:none;
+}
+
+/* телефон */
+@media(max-width:768px){
+
+  h1{
+    font-size:42px;
+  }
+
+  p{
+    font-size:15px;
+  }
+
+  .slide{
+    flex-direction:column;
+    text-align:center;
+  }
+
+  .arrow{
+    position:static;
+    margin-top:15px;
+  }
+
+}
+</style>
+</head>
+
+<body>
+
+<!-- Главный экран -->
+<div class="container">
+
+<h1>Здравствуйте!</h1>
+
+<p>
+Сегодня я расскажу о птице киви — одном из самых необычных животных Новой Зеландии.
+</p>
+
+<p>
+Вы узнаете о её внешнем виде, образе жизни, местах обитания и значении для природы.
+</p>
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtnWa1g42-GlARUBFy-AYj72tBoZEO2JBR8kFTNUPND1stkqurJBCosr0&s=10" style="width:260px; border-radius:6px;">
+
+<br>
+
+<a href="#slide1" class="start">Начать</a>
+
+</div>
+
+<!-- Слайд 1 -->
+<section id="slide1">
+
+<div class="slide">
+
+<div class="text">
+
+<h2>Общая информация</h2>
+
+<p>
+Киви — это маленькая нелетающая птица, которая обитает только в Новой Зеландии. Она считается символом страны и является одной из самых известных птиц в мире. Несмотря на маленькие крылья, киви практически не умеет летать.
+</p>
+
+<p>
+Тело птицы покрыто мягкими перьями, похожими на шерсть. У неё длинный клюв с ноздрями на конце — это редкая особенность среди птиц. Благодаря хорошему обонянию киви легко находит пищу даже ночью.
+</p>
+
+<p>
+Размером киви примерно с домашнюю курицу, но при этом она относится к древним видам птиц. Учёные считают её одной из самых необычных птиц на планете. Сегодня многие виды киви находятся под защитой.
+</p>
+
+</div>
+
+<div class="image">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThLCKUXZRY40q5b-h5v73NglEZNygHXMwu9ZNNWasNvYtqPfdDyqiLkMw&s=10">
+</div>
+
+</div>
+
+<a href="#slide2" class="arrow">↓</a>
+
+</section>
+
+<!-- Слайд 2 -->
+<section id="slide2">
+
+<div class="slide">
+
+<div class="text">
+
+<h2>Образ жизни</h2>
+
+<p>
+Киви ведёт ночной образ жизни и днём обычно прячется в норах или среди корней деревьев. Ночью птица выходит на поиски пищи. Она передвигается медленно, но хорошо ориентируется в темноте.
+</p>
+
+<p>
+Питается киви червями, насекомыми, личинками и небольшими плодами. С помощью длинного клюва птица исследует землю и находит добычу по запаху. Её слух и обоняние развиты намного лучше зрения.
+</p>
+
+<p>
+Киви обычно живут поодиночке или парами и защищают свою территорию. Эти птицы могут жить много лет и отличаются спокойным поведением. Они редко показываются людям, поэтому увидеть их в природе довольно сложно.
+</p>
+
+</div>
+
+<div class="image">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTq3vC3nF4dwphvX4P7iIm83tLdTphHOQEow9kyD7gTaw&s">
+</div>
+
+</div>
+
+<a href="#slide3" class="arrow">↓</a>
+
+</section>
+
+<!-- Слайд 3 -->
+<section id="slide3">
+
+<div class="slide">
+
+<div class="text">
+
+<h2>Среда обитания и влияние на природу</h2>
+
+<p>
+Киви живут в лесах, кустарниках и влажных районах Новой Зеландии. Они выбирают тихие места с мягкой почвой, где можно легко искать пищу. Большую часть времени птицы проводят на земле.
+</p>
+
+<p>
+Эти птицы помогают природе, уничтожая насекомых и различных вредителей. Также они участвуют в распространении семян растений. Благодаря этому поддерживается природный баланс лесов.
+</p>
+
+<p>
+Сегодня киви находятся под угрозой из-за вырубки лесов и появления хищников. Люди создают специальные заповедники и программы защиты, чтобы сохранить этот редкий вид. Киви считается важной частью природы Новой Зеландии.  [oai_citation:0‡The Animal Map](https://theanimalmap.com/en/animals/kiwi?utm_source=chatgpt.com)
+</p>
+
+</div>
+
+<div class="image">
+<img src="https://worldbirds.ru/images/stories/kivi.jpg">
+</div>
+
+</div>
+
+<a href="#slide4" class="arrow">↓</a>
+
+</section>
+
+<!-- Заключение -->
+<section id="slide4">
+
+<div class="slide">
+
+<div class="text">
+
+<h2>Заключение</h2>
+
+<p>
+Птица киви — одно из самых необычных животных на Земле. Она отличается своим внешним видом, образом жизни и поведением.
+</p>
+
+<p>
+Изучение таких животных помогает лучше понять природу и необходимость её защиты. Очень важно сохранять редкие виды и их среду обитания. Спасибо за внимание!
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+</body>
+</html>
